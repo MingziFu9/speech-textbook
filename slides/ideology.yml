@@ -1,0 +1,53 @@
+# 课程思政 · 思维工具微课（与网页教材中嵌入的微课一一对应）
+# 生成课件时，本章有微课的，会在对应小节末尾自动加一页“思维工具微课”，也可在底稿里写 !ideology 编号 指定位置。
+# 微课重做或换链接时只改这里：video 是网页教材里的视频路径（相对 site_url），cover 是封面截图。
+- id: S1
+  title: 机器听不懂他说话，是他的问题吗？
+  tool: 换位思考
+  duration: '4:33'
+  summary: 语音识别对不同人群的错误率差了一倍，换位思考：是机器没听懂谁。
+  chapter: 4
+  section: '4.7'
+  section_title: 影响准确率的因素
+  video: assets/video/s1.mp4
+  cover: images/ideology/s1.jpg
+- id: S2
+  title: 手里有她的录音，就能做成 AI 声音吗？
+  tool: 授权与知情
+  duration: '4:06'
+  summary: 配音演员的录音被拿去训练 AI 声音出售，克隆声音必须先取得授权。
+  chapter: 8
+  section: '8.1'
+  section_title: 什么是语音克隆
+  video: assets/video/s2.mp4
+  cover: images/ideology/s2.jpg
+- id: S3
+  title: 转写得又快又全，可以直接发出去吗？
+  tool: AI 起草、我来验证
+  duration: '4:08'
+  summary: 会议转写又快又全，却把十四万听成了四十万：发出去之前要人来核对。
+  chapter: 4
+  section: '4.3'
+  section_title: 长录音：切句、标点和字幕
+  video: assets/video/s3.mp4
+  cover: images/ideology/s3.jpg
+- id: S4
+  title: 电话里是儿子的声音，就一定是儿子吗？
+  tool: 三问来源
+  duration: '4:01'
+  summary: 电话里是儿子的声音也可能是合成的，转账前先换个渠道核实来源。
+  chapter: 7
+  section: '7.6'
+  section_title: 语音转换：换一副嗓子
+  video: assets/video/s4.mp4
+  cover: images/ideology/s4.jpg
+- id: S5
+  title: 一本书合成完了，才发现读错了？
+  tool: 验收标准先行
+  duration: '4:43'
+  summary: 有声书合成一夜，却读错年份和多音字，先定好验收清单再批量合成。
+  chapter: 6
+  section: '6.4'
+  section_title: 读得更自然
+  video: assets/video/s5.mp4
+  cover: images/ideology/s5.jpg

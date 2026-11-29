@@ -21,6 +21,10 @@ labs_per_chapter: 4                   # 每章实验数；0 表示没有实验
 lab_section: 本章实验                 # 实验部分的二级标题；导论用“在线体验”
 lab_word: 实验                        # 每个实验的三级标题前缀（### 实验 N-M）；导论用“体验”
 frontier_title: 前沿视窗              # 每章“前沿”小节的名称，导论用“身边的 AI”
+slides:                               # 课件的课程特色（系列统一版式见 tools/make_slides.py）
+  family: 应用                        # 课程群：基础 / 系统 / 数据 / 模型 / 应用，决定主题色
+  case: 幸福里社区语音服务站 · 工作人员小周   # 封面“贯穿案例”
+  character: xiaozhou                 # 故事页默认人物插画 slides/images/xiaozhou.png
 certificates: []                      # 人才培养方案没有给本课挂证书
 
 # 章节：dir 是 docs/chapters/ 下的文件夹名（两位章号开头），short 用于学习图谱等窄处
