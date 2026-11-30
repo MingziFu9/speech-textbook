@@ -413,13 +413,28 @@ def add_rich(paragraph, text, size, color=INK, bold=False, strong=None):
             style_run(run, size, color, bold)
 
 
+MATH_SYMS = {r"\\times": "×", r"\\div": "÷", r"\\cdot": "·", r"\\le": "≤", r"\\ge": "≥", r"\\ne": "≠", r"\\pm": "±"}
+
+
+def unmath(s):
+    """行内公式 $a = (1, 0)$ 在课件里直接显示成普通文字"""
+    def fix(m):
+        t = m.group(1)
+        for k, v in MATH_SYMS.items():
+            t = re.sub(k + r"(?![a-zA-Z])", v, t)
+        t = re.sub(r"\\sqrt\{([^}]*)\}", r"√(\1)", t)
+        t = re.sub(r"\\frac\{([^}]*)\}\{([^}]*)\}", r"(\1)/(\2)", t)
+        return t.replace("\\", "")
+    return re.sub(r"(?<![\w$])\$([^$\n]+?)\$(?!\w)", fix, s)
+
+
 def plain_keep(s):
     """去掉链接等标记，但保留 **加粗** 和 `代码`"""
     s = ICON_RE.sub("", s)
     s = re.sub(r'<sup class="cite">.*?</sup>', "", s)
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)(\{[^}]*\})?", r"\1", s)
     s = re.sub(r"\{ *[.#:a-z][^}]*\}", "", s)
-    s = "".join(part if part.startswith("`") else re.sub(r"<[^>]+>", "", part)   # 代码里的 <class 'int'> 要保留
+    s = "".join(part if part.startswith("`") else unmath(re.sub(r"<[^>]+>", "", part))   # 代码里的 <class 'int'> 要保留
                 for part in re.split(r"(`[^`]*`)", s))
     return s.replace("&lt;", "<").replace("&gt;", ">")  # 想在页面上显示尖括号时写 &lt; &gt;
 
