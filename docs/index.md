@@ -1,6 +1,6 @@
-# TTS、SST 与语音克隆的理论与应用
+# TTS、STT 与语音克隆的理论与应用
 
-**面向成人教育人工智能技术应用专业（专科）的《TTS、SST 与语音克隆的理论与应用》教材**
+**面向成人教育人工智能技术应用专业（专科）的《TTS、STT 与语音克隆的理论与应用》教材**
 
 <!-- 书名、课程信息框和“目录与实验”表由 python tools/course.py sync 根据 course.yml 生成；全书概览表由 python tools/book_stats.py 生成 -->
 

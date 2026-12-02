@@ -173,7 +173,7 @@ VAD 切出来的每一句都知道自己从第几秒开始、第几秒结束，�
 
 第一行是序号，第二行是“开始 --> 结束”（时:分:秒,毫秒），第三行是文字。把 `meeting.srt` 和同名的视频文件放在同一个文件夹里，用常见的视频播放器打开视频，字幕就会自动显示；剪映等剪辑软件也可以导入 SRT。
 
-??? microvideo "思维工具微课｜转写得又快又全，可以直接发出去吗？　4 分 08 秒"
+??? microvideo "思维工具微课｜转写得又快又全，可以直接发出去吗？　2 分 24 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/s3.jpg">
       <source src="../../assets/video/s3.mp4" type="video/mp4">
@@ -327,7 +327,7 @@ x iǎo zh àn x iǎo zh àn @小站小站
 - **安全**：录音和文字存放在有权限控制的地方，不随手发到群里、不拷到个人 U 盘；
 - **慎用云端**：用云平台识别等于把录音交给服务商处理，要选正规平台、看清隐私条款；含敏感信息的录音优先用离线模型。
 
-??? microvideo "思维工具微课｜机器听不懂他说话，是他的问题吗？　4 分 33 秒"
+??? microvideo "思维工具微课｜机器听不懂他说话，是他的问题吗？　2 分 20 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/s1.jpg">
       <source src="../../assets/video/s1.mp4" type="video/mp4">

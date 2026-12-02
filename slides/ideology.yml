@@ -4,7 +4,7 @@
 - id: S1
   title: 机器听不懂他说话，是他的问题吗？
   tool: 换位思考
-  duration: '4:33'
+  duration: '2:20'
   summary: 语音识别对不同人群的错误率差了一倍，换位思考：是机器没听懂谁。
   chapter: 4
   section: '4.7'
@@ -14,7 +14,7 @@
 - id: S2
   title: 手里有她的录音，就能做成 AI 声音吗？
   tool: 授权与知情
-  duration: '4:06'
+  duration: '2:31'
   summary: 配音演员的录音被拿去训练 AI 声音出售，克隆声音必须先取得授权。
   chapter: 8
   section: '8.1'
@@ -24,7 +24,7 @@
 - id: S3
   title: 转写得又快又全，可以直接发出去吗？
   tool: AI 起草、我来验证
-  duration: '4:08'
+  duration: '2:24'
   summary: 会议转写又快又全，却把十四万听成了四十万：发出去之前要人来核对。
   chapter: 4
   section: '4.3'
@@ -34,7 +34,7 @@
 - id: S4
   title: 电话里是儿子的声音，就一定是儿子吗？
   tool: 三问来源
-  duration: '4:01'
+  duration: '2:10'
   summary: 电话里是儿子的声音也可能是合成的，转账前先换个渠道核实来源。
   chapter: 7
   section: '7.6'
@@ -44,8 +44,8 @@
 - id: S5
   title: 一本书合成完了，才发现读错了？
   tool: 验收标准先行
-  duration: '4:43'
-  summary: 有声书合成一夜，却读错年份和多音字，先定好验收清单再批量合成。
+  duration: '2:25'
+  summary: 这套微课的配音也读错过年份和多音字，先写好验收标准再批量合成。
   chapter: 6
   section: '6.4'
   section_title: 读得更自然

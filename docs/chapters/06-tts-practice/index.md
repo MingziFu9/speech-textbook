@@ -207,7 +207,7 @@ print(sentences)       # ['冬天到了，天气越来越冷。', '请大家注�
 
 经验是：**常见单词按标准写法写**（Wi-Fi 加连字符）；**要逐个字母读的缩写，字母之间加空格**；**字母和数字之间加空格**。改完一定要听一遍，也可以用回识别检查。实在读不好的，换成中文说法（“无线网络”“手机应用”“人工智能助手”），对老年听众反而更友好。
 
-??? microvideo "思维工具微课｜一本书合成完了，才发现读错了？　4 分 43 秒"
+??? microvideo "思维工具微课｜一本书合成完了，才发现读错了？　2 分 25 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/s5.jpg">
       <source src="../../assets/video/s5.mp4" type="video/mp4">

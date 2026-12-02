@@ -235,7 +235,7 @@ flowchart LR
 
 两者都能“冒用”别人的声音，所以伦理和法律要求是一样的，第 8 章一起讲。
 
-??? microvideo "思维工具微课｜电话里是儿子的声音，就一定是儿子吗？　4 分 01 秒"
+??? microvideo "思维工具微课｜电话里是儿子的声音，就一定是儿子吗？　2 分 10 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/s4.jpg">
       <source src="../../assets/video/s4.mp4" type="video/mp4">
